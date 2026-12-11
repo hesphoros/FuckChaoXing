@@ -1,0 +1,12 @@
+[submodule "ThirdParty/ChaoXingSign"]
+	path = ThirdParty/ChaoXingSign
+	url = https://github.com/HEDBS/chaoxing-sign
+[submodule "ThirdParty/ChaoXingAIAssistant"]
+	path = ThirdParty/ChaoXingAIAssistant
+	url = https://github.com/zhu-hailin/chaoxing-ai-assistant.git
+[submodule "ThirdParty/AutoChaoXingCli"]
+	path = ThirdParty/AutoChaoXingCli
+	url = https://github.com/Samueli924/chaoxing.git
+[submodule "ThirdParty/ChaoXingFast"]
+	path = ThirdParty/ChaoXingFast
+	url = https://github.com/zqian6263-design/Chaoxing_Fast.git
