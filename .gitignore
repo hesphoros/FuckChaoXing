@@ -1,0 +1,26 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Private API research repository (excluded from public repo)
+ApiResearch/
+
+# Raw traffic captures (AR-501 / AR-503)
+*.har
+*.pcap
+*.pcapng
+*.chls
+*.chlsj
+*.mitm
+raw-captures/
+
+# Local secrets & Bruno local environments (AR-306 / AR-503)
+.env
+.env.*
+!.env.example
+ApiResearch/collections/bruno/environments/local.bru
+ApiResearch/collections/bruno/environments/*.secret.bru
+collections/bruno/environments/local.bru
+collections/bruno/environments/*.secret.bru
