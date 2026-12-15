@@ -10,3 +10,15 @@
 [submodule "ThirdParty/ChaoXingFast"]
 	path = ThirdParty/ChaoXingFast
 	url = https://github.com/zqian6263-design/Chaoxing_Fast.git
+[submodule "ThirdParty/ChaoXingSignFaker"]
+	path = ThirdParty/ChaoXingSignFaker
+	url = https://github.com/aquamarine5/ChaoxingSignFaker
+[submodule "ThirdParty/Doraemon"]
+	path = ThirdParty/Doraemon
+	url = https://github.com/CofbroTeam/Doraemon
+[submodule "ThirdParty/ChaoXingAPI"]
+	path = ThirdParty/ChaoXingAPI
+	url = https://github.com/LIXIYAN01/chaoxing-api.git
+[submodule "ThirdParty/ChaoXingSignApp"]
+	path = ThirdParty/ChaoXingSignApp
+	url = https://github.com/eric-gitta-moore/chaoxing-sign-app
